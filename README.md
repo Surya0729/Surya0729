@@ -1,16 +1,13 @@
-## Hi there 👋
+# StratoHex 👋
 
-<!--
-**Surya0729/Surya0729** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded Systems engineering student, exploring the unseen logic that powers the world.  
+Driven by curiosity and ambition, aiming to build systems that push the limits of what's possible.  
 
-Here are some ideas to get you started:
+### Tools & Tech
+C, C++, Python, Java | Git, VS Code, PlatformIO | RTOS concepts & hardware interfacing  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Reach Me
+✉️ rama27surya@gmail.com  
+ 
+
+> "Flying where others can’t, coding what others won’t"
